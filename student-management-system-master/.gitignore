@@ -1,0 +1,27 @@
+# Maven
+/target/
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local persistent H2 database files
+/data/*.mv.db
+/data/*.trace.db
+/data/*.lock.db
+/data/*.script
+
+
+# Logs
+*.log
+
